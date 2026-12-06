@@ -1,0 +1,38 @@
+name: Verify Formulas
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    name: Ruby Syntax & Formula Verification
+    runs-on: macos-latest
+    steps:
+      - name: Check out tap
+        uses: actions/checkout@v4
+
+      - name: Check Ruby syntax on all formulas
+        run: |
+          for f in Formula/*.rb; do
+            ruby -c "$f"
+          done
+
+      - name: Check formula count & SHA-256 format
+        run: |
+          python3 - <<'PY'
+          import pathlib, re
+          formulas = sorted(pathlib.Path("Formula").glob("*.rb"))
+          assert len(formulas) == 8, f"Expected 8 formulas, got {len(formulas)}"
+          for p in formulas:
+              txt = p.read_text(encoding="utf-8")
+              assert re.search(r'sha256 "[0-9a-f]{64}"', txt), f"Invalid sha256 in {p}"
+              assert 'license "MIT"' in txt, f"Missing MIT license in {p}"
+              print("OK:", p)
+          PY
