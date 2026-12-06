@@ -1,8 +1,8 @@
 class SovereignVerifyMcp < Formula
-  desc "Zero-dep 10-tool pure Python stdlib MCP Server for 2026-2028 compliance & FinOps"
+  desc "Zero-dep 12-tool pure Python stdlib MCP Server for 2026-2028 compliance & FinOps"
   homepage "https://pjrpjr.github.io/sovereign-verify-mcp/"
-  url "https://github.com/pjrpjr/sovereign-verify-mcp/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "023fe1a0c8ce0d0f497f7f0c97abdf3eef2785a15be6cb570b2b72a83a94e6f3"
+  url "https://github.com/pjrpjr/sovereign-verify-mcp/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "9d651a05e82b6d2058048a9de8356b81f86d348ac8ea91cdd63ea5b5e82cf827"
   license "MIT"
 
   depends_on "python@3.12"
