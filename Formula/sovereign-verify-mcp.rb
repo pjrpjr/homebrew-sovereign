@@ -1,22 +1,23 @@
 class SovereignVerifyMcp < Formula
-  desc "Zero-dependency 8-in-1 compliance, FinOps and GPU escrow stdio MCP server"
+  desc "Zero-dep 10-tool pure Python stdlib MCP Server for 2026-2028 compliance & FinOps"
   homepage "https://pjrpjr.github.io/sovereign-verify-mcp/"
-  url "https://github.com/pjrpjr/sovereign-verify-mcp/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "1843d818d27b256d3e67b517555fb395113b2ebcc006a6038f7f57d55d7ba6c4"
+  url "https://github.com/pjrpjr/sovereign-verify-mcp/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "023fe1a0c8ce0d0f497f7f0c97abdf3eef2785a15be6cb570b2b72a83a94e6f3"
   license "MIT"
 
-  depends_on "python@3"
+  depends_on "python@3.12"
 
   def install
-    libexec.install "sovereign_verify_mcp.py"
+    libexec.install Dir["*"]
     (bin/"sovereign-verify-mcp").write <<~EOS
-      #!/bin/sh
-      exec "#{Formula["python@3"].opt_bin}/python3" "#{libexec}/sovereign_verify_mcp.py" "$@"
+      #!/bin/bash
+      export PYTHONPATH="#{libexec}"
+      exec "#{Formula["python@3.12"].opt_bin}/python3.12" -m sovereign_verify_mcp "$@"
     EOS
     chmod 0755, bin/"sovereign-verify-mcp"
   end
 
   test do
-    assert_match "sovereign-verify-mcp", shell_output("#{bin}/sovereign-verify-mcp --help")
+    system "#{bin}/sovereign-verify-mcp", "--help"
   end
 end
