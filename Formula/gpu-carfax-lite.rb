@@ -5,14 +5,14 @@ class GpuCarfaxLite < Formula
   sha256 "bafa412db11646c7ef0c121fb01fc4bc2980ec6b32a6df20b499618052f304b3"
   license "MIT"
 
-  depends_on "python@3.12"
+  depends_on "python@3"
 
   def install
     libexec.install "gpu_carfax_lite.py"
     pkgshare.install "examples"
     (bin/"gpu-carfax-lite").write <<~EOS
       #!/bin/sh
-      exec "#{Formula["python@3.12"].opt_bin}/python3" "#{libexec}/gpu_carfax_lite.py" "$@"
+      exec "#{Formula["python@3"].opt_bin}/python3" "#{libexec}/gpu_carfax_lite.py" "$@"
     EOS
     chmod 0755, bin/"gpu-carfax-lite"
   end

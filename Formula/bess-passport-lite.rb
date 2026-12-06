@@ -5,14 +5,14 @@ class BessPassportLite < Formula
   sha256 "31fe74625d1a63f23114b8a26647bbad2132e1031179b55a9698601226d2d704"
   license "MIT"
 
-  depends_on "python@3.12"
+  depends_on "python@3"
 
   def install
     libexec.install "bess_passport_lite.py"
     pkgshare.install "examples"
     (bin/"bess-passport-lite").write <<~EOS
       #!/bin/sh
-      exec "#{Formula["python@3.12"].opt_bin}/python3" "#{libexec}/bess_passport_lite.py" "$@"
+      exec "#{Formula["python@3"].opt_bin}/python3" "#{libexec}/bess_passport_lite.py" "$@"
     EOS
     chmod 0755, bin/"bess-passport-lite"
   end

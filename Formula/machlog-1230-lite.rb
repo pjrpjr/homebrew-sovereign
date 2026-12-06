@@ -5,14 +5,14 @@ class Machlog1230Lite < Formula
   sha256 "d53ceec10cf6f7333486146fb677ee737702cc5a011a440b9586f05e9f6f70a4"
   license "MIT"
 
-  depends_on "python@3.12"
+  depends_on "python@3"
 
   def install
     libexec.install "machlog_1230_lite.py"
     pkgshare.install "examples"
     (bin/"machlog-1230-lite").write <<~EOS
       #!/bin/sh
-      exec "#{Formula["python@3.12"].opt_bin}/python3" "#{libexec}/machlog_1230_lite.py" "$@"
+      exec "#{Formula["python@3"].opt_bin}/python3" "#{libexec}/machlog_1230_lite.py" "$@"
     EOS
     chmod 0755, bin/"machlog-1230-lite"
   end

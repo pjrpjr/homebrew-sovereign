@@ -5,14 +5,14 @@ class Dd2vm < Formula
   sha256 "cbf79912b70f218fca28e8587fc1a2311525e5a15dc080173d3112884665454d"
   license "MIT"
 
-  depends_on "python@3.12"
+  depends_on "python@3"
 
   def install
     libexec.install "dd2vm.py"
     pkgshare.install "examples"
     (bin/"dd2vm").write <<~EOS
       #!/bin/sh
-      exec "#{Formula["python@3.12"].opt_bin}/python3" "#{libexec}/dd2vm.py" "$@"
+      exec "#{Formula["python@3"].opt_bin}/python3" "#{libexec}/dd2vm.py" "$@"
     EOS
     chmod 0755, bin/"dd2vm"
   end

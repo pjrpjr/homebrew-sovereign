@@ -5,14 +5,14 @@ class Feedlock45zLite < Formula
   sha256 "55123365f1f682c527780c4086eaa621f758194165ca4d778f2dbbb0252df0ab"
   license "MIT"
 
-  depends_on "python@3.12"
+  depends_on "python@3"
 
   def install
     libexec.install "feedlock_45z_lite.py"
     pkgshare.install "examples"
     (bin/"feedlock-45z-lite").write <<~EOS
       #!/bin/sh
-      exec "#{Formula["python@3.12"].opt_bin}/python3" "#{libexec}/feedlock_45z_lite.py" "$@"
+      exec "#{Formula["python@3"].opt_bin}/python3" "#{libexec}/feedlock_45z_lite.py" "$@"
     EOS
     chmod 0755, bin/"feedlock-45z-lite"
   end
