@@ -1,55 +1,26 @@
-# Homebrew Tap: `pjrpjr/homebrew-sovereign`
+# `pjrpjr/homebrew-sovereign`
 
-Zero-dependency, pure Python 3 stdlib, offline-verifiable CLI toolkits for **2026–2027 regulatory cliffs, FinOps renewal leverage, and hardware escrow verification**.
-
-> **Live Flagship Hub & Interactive Ed25519 Verifier:** [`https://pjrpjr.github.io/`](https://pjrpjr.github.io/)  
-> **173-Domain DOJ 28 CFR Part 202 Empirical Audit Report:** [`https://pjrpjr.github.io/part202-audit-lite/report-2026.html`](https://pjrpjr.github.io/part202-audit-lite/report-2026.html)
-
-## Quick Install
+Official Homebrew Tap for all **12 zero-dependency MIT Sovereign Verification & Compliance CLI tools & MCP server**.
 
 ```bash
 brew tap pjrpjr/sovereign
 ```
 
-Install any toolkit individually:
+## Available Formulae (12)
 
-```bash
-brew install pjrpjr/sovereign/dd2vm
-brew install pjrpjr/sovereign/part202-audit-lite
-brew install pjrpjr/sovereign/gpu-carfax-lite
-brew install pjrpjr/sovereign/nsa-safe-harbor
-brew install pjrpjr/sovereign/feedlock-45z-lite
-brew install pjrpjr/sovereign/machlog-1230-lite
-brew install pjrpjr/sovereign/bess-passport-lite
-brew install pjrpjr/sovereign/humangate-admt-lite
-```
+| Formula | Version | Live Browser Demo | Purpose |
+|---|---|---|---|
+| `brew install pjrpjr/sovereign/dd2vm` | `v0.1.0` | [Demo](https://pjrpjr.github.io/dd2vm/) | Datadog → VictoriaMetrics AST compiler + `"is_reliable": false` shadow stack |
+| `brew install pjrpjr/sovereign/part202-audit-lite` | `v0.3.0` | [Top-359 Index](https://pjrpjr.github.io/part202-audit-lite/) | Passive DOJ 28 CFR Part 202 `/ads.txt` & SSP `sellers.json` auditor |
+| `brew install pjrpjr/sovereign/gpu-carfax-lite` | `v0.1.0` | [Demo](https://pjrpjr.github.io/gpu-carfax-lite/) | Secondary-market H100/A100 fail-closed escrow grader |
+| `brew install pjrpjr/sovereign/nsa-safe-harbor` | `v0.1.0` | [Demo](https://pjrpjr.github.io/nsa-safe-harbor/) | 237-line 0-BAA HIPAA §164.514(b)(2) X12 835 scrubber & `$15` IDR estimator |
+| `brew install pjrpjr/sovereign/feedlock-45z-lite` | `v0.1.0` | [Demo](https://pjrpjr.github.io/feedlock-45z-lite/) | IRC §45Z North America feedstock mass conservation & DOE GREET `.xlsx` lock |
+| `brew install pjrpjr/sovereign/machlog-1230-lite` | `v0.1.0` | [Demo](https://pjrpjr.github.io/machlog-1230-lite/) | EU Machinery Reg (EU) 2023/1230 (Jan 2027) & CRA CycloneDX/OpenVEX auditor |
+| `brew install pjrpjr/sovereign/bess-passport-lite` | `v0.1.0` | [Demo](https://pjrpjr.github.io/bess-passport-lite/) | EU 2023/1542 BESS external calibrated meter anti-tamper & 70-field JSON-LD DPP |
+| `brew install pjrpjr/sovereign/humangate-admt-lite` | `v0.1.0` | [Demo](https://pjrpjr.github.io/humangate-admt-lite/) | CA CPPA ADMT (Jan 2027) & EU AI Act Annex III zero-PII canary verifier |
+| `brew install pjrpjr/sovereign/macr-gate-48e-lite` | `v0.1.0` | [Demo](https://pjrpjr.github.io/macr-gate-48e-lite/) | OBBBA & IRS Notice 2026-15 §48E/§45Y/§45X PFE MACR safe harbor auditor |
+| `brew install pjrpjr/sovereign/gridbond-proof-lite` | `v0.1.0` | [Demo](https://pjrpjr.github.io/gridbond-proof-lite/) | ERCOT SB 6 & FERC 2023-A interconnection bond/LC anti-duplication & GeoJSON verifier |
+| `brew install pjrpjr/sovereign/ppwr-seal-2027-lite` | `v0.1.0` | [Demo](https://pjrpjr.github.io/ppwr-seal-2027-lite/) | EU PPWR (EU) 2025/40 food-contact PFAS, formulation-drift & Art.39 DoC verifier |
+| `brew install pjrpjr/sovereign/sovereign-verify-mcp` | `v0.1.0` | [MCP Docs](https://pjrpjr.github.io/sovereign-verify-mcp/) | 8-in-1 zero-dependency stdio MCP server for Claude Desktop / Cursor / Windsurf |
 
-Or run ephemerally via `uvx` (zero install):
-
-```bash
-uvx --from git+https://github.com/pjrpjr/dd2vm dd2vm --help
-uvx --from git+https://github.com/pjrpjr/part202-audit-lite part202-audit-lite --help
-uvx --from git+https://github.com/pjrpjr/gpu-carfax-lite gpu-carfax-lite --help
-uvx --from git+https://github.com/pjrpjr/nsa-safe-harbor nsa-safe-harbor --help
-uvx --from git+https://github.com/pjrpjr/feedlock-45z-lite feedlock-45z-lite --help
-uvx --from git+https://github.com/pjrpjr/machlog-1230-lite machlog-1230-lite --help
-uvx --from git+https://github.com/pjrpjr/bess-passport-lite bess-passport-lite --help
-uvx --from git+https://github.com/pjrpjr/humangate-admt-lite humangate-admt-lite --help
-```
-
-## Included Formulas (8/8 MIT)
-
-| Formula | Version | Live HTTPS Demo | Repository |
-|---|---:|---|---|
-| `dd2vm` | `0.1.0` | [pjrpjr.github.io/dd2vm](https://pjrpjr.github.io/dd2vm/) | [pjrpjr/dd2vm](https://github.com/pjrpjr/dd2vm) |
-| `part202-audit-lite` | `0.2.0` | [pjrpjr.github.io/part202-audit-lite](https://pjrpjr.github.io/part202-audit-lite/) | [pjrpjr/part202-audit-lite](https://github.com/pjrpjr/part202-audit-lite) |
-| `gpu-carfax-lite` | `0.1.0` | [pjrpjr.github.io/gpu-carfax-lite](https://pjrpjr.github.io/gpu-carfax-lite/) | [pjrpjr/gpu-carfax-lite](https://github.com/pjrpjr/gpu-carfax-lite) |
-| `nsa-safe-harbor` | `0.1.0` | [pjrpjr.github.io/nsa-safe-harbor](https://pjrpjr.github.io/nsa-safe-harbor/) | [pjrpjr/nsa-safe-harbor](https://github.com/pjrpjr/nsa-safe-harbor) |
-| `feedlock-45z-lite` | `0.1.0` | [pjrpjr.github.io/feedlock-45z-lite](https://pjrpjr.github.io/feedlock-45z-lite/) | [pjrpjr/feedlock-45z-lite](https://github.com/pjrpjr/feedlock-45z-lite) |
-| `machlog-1230-lite` | `0.1.0` | [pjrpjr.github.io/machlog-1230-lite](https://pjrpjr.github.io/machlog-1230-lite/) | [pjrpjr/machlog-1230-lite](https://github.com/pjrpjr/machlog-1230-lite) |
-| `bess-passport-lite` | `0.1.0` | [pjrpjr.github.io/bess-passport-lite](https://pjrpjr.github.io/bess-passport-lite/) | [pjrpjr/bess-passport-lite](https://github.com/pjrpjr/bess-passport-lite) |
-| `humangate-admt-lite` | `0.1.0` | [pjrpjr.github.io/humangate-admt-lite](https://pjrpjr.github.io/humangate-admt-lite/) | [pjrpjr/humangate-admt-lite](https://github.com/pjrpjr/humangate-admt-lite) |
-
-## License
-
-MIT — see [LICENSE](./LICENSE).
+Flagship Hub: https://pjrpjr.github.io/

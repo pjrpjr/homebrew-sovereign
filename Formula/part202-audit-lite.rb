@@ -1,8 +1,8 @@
 class Part202AuditLite < Formula
   desc "Passive DOJ 28 CFR Part 202 /ads.txt & sellers.json exposure auditor"
   homepage "https://pjrpjr.github.io/part202-audit-lite/"
-  url "https://github.com/pjrpjr/part202-audit-lite/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "d57ba91cd83f39ae30555250b1d027ed629d1b2fbe5e23e240cbccbeef635700"
+  url "https://github.com/pjrpjr/part202-audit-lite/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "86ac8362454f83ad5441819a1aed309df07f17f1c501ef7dda2e7d5894434817"
   license "MIT"
 
   depends_on "python@3"
