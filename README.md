@@ -10,7 +10,7 @@ brew tap pjrpjr/sovereign
 
 | Formula | Version | Live Browser Demo | Purpose |
 |---|---|---|---|
-| `brew install pjrpjr/sovereign/iron-router` | `v2.2.0` | [Homepage](https://pjrpjr.github.io/iron-atoms/) | 1-line `OPENAI_BASE_URL` LLM cost-routing proxy (60–95% savings), exact-fraction Ed25519 clearing & STDIO MCP |
+| `brew install pjrpjr/sovereign/iron-router` | `v2.2.1` | [Homepage](https://pjrpjr.github.io/iron-atoms/) | 1-line `OPENAI_BASE_URL` LLM cost-routing proxy (60–95% savings), exact-fraction Ed25519 clearing & STDIO MCP |
 | `brew install pjrpjr/sovereign/dd2vm` | `v0.1.0` | [Demo](https://pjrpjr.github.io/dd2vm/) | Datadog → VictoriaMetrics AST compiler + `"is_reliable": false` shadow stack |
 | `brew install pjrpjr/sovereign/part202-audit-lite` | `v0.3.0` | [Top-359 Index](https://pjrpjr.github.io/part202-audit-lite/) | Passive DOJ 28 CFR Part 202 `/ads.txt` & SSP `sellers.json` auditor |
 | `brew install pjrpjr/sovereign/gpu-carfax-lite` | `v0.1.0` | [Demo](https://pjrpjr.github.io/gpu-carfax-lite/) | Secondary-market H100/A100 fail-closed escrow grader |
