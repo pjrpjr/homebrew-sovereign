@@ -29,7 +29,7 @@ jobs:
           python3 - <<'PY'
           import pathlib, re
           formulas = sorted(pathlib.Path("Formula").glob("*.rb"))
-          assert len(formulas) == 8, f"Expected 8 formulas, got {len(formulas)}"
+          assert len(formulas) >= 19, f"Expected >= 19 formulas, got {len(formulas)}"
           for p in formulas:
               txt = p.read_text(encoding="utf-8")
               assert re.search(r'sha256 "[0-9a-f]{64}"', txt), f"Invalid sha256 in {p}"
