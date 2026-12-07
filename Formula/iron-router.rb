@@ -1,8 +1,8 @@
 class IronRouter < Formula
   desc "Zero-dependency OpenAI cost-routing proxy (60-95% LLM savings), Ed25519 clearing & STDIO MCP"
   homepage "https://pjrpjr.github.io/iron-atoms/"
-  url "https://github.com/pjrpjr/iron-atoms/releases/download/v2.2.1/iron_atoms_core-2.2.1.tar.gz"
-  sha256 "85751007d7fc22a0159b5d7b7fb9066f2300982024d9fd900d89c33e5760c009"
+  url "https://github.com/pjrpjr/iron-atoms/releases/download/v2.2.2/iron_atoms_core-2.2.2.tar.gz"
+  sha256 "e6eb10ac28dca37f4b975bc147344c4c3ed9eb0d888a8f4523cb3d85525f301f"
   license "MIT"
 
   depends_on "python@3.12"
@@ -20,7 +20,7 @@ class IronRouter < Formula
   end
 
   test do
-    assert_match "2.2.1", shell_output("#{bin}/iron-router doctor")
+    assert_match "2.2.2", shell_output("#{bin}/iron-router doctor")
     quote = shell_output("#{bin}/iron-router clearing-quote --model anthropic/claude-sonnet-4.6 --monthly-requests 200000")
     assert_match "\"saved_pct\"", quote
   end
